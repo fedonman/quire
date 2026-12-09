@@ -1,0 +1,40 @@
+# The venue's limits, in the form paper/tools/limits.py reads. quire-venue
+# fills this from cfp.md and author-guidelines.md; until then nothing is checked.
+# Where the guidelines leave the counting open, choose the conservative reading
+# and record it in the manuscript-toolchain decision record.
+
+venue = "pending"
+article_type = "pending"
+review_mode = "pending"   # "single-anonymous", "double-anonymous" or "open", as the venue runs it
+registration = ""    # abstract or paper registration deadline, YYYY-MM-DD, if the venue has one
+deadline = ""        # submission deadline, YYYY-MM-DD
+target_submit = ""   # the date the roadmap plans to submit by, a few days earlier
+
+[length]
+unit = "none"        # "words", "pages" or "none"
+min = 0
+max = 0
+target_max = 0       # the ceiling drafting aims at, some margin below max
+count_bibliography = true
+count_verbatim = true
+float_words = 0      # words charged per figure or table, when the venue charges them
+exclude_files = []   # files whose words do not count, relative to paper/
+
+[pages]
+max = 0              # page limit, 0 if none
+references_excluded = true
+refname = "References"   # the references heading as it prints in the PDF
+
+[abstract]
+max_words = 0
+citations = true     # false when the abstract may not cite
+math = true          # false when the abstract may not hold math
+
+[title]
+max_words = 0
+
+[references]
+max = 0              # 0 if no limit
+
+[response]
+rebuttal_words = 0   # the word limit of an author response (rebuttal) phase; 0 if the venue has none

@@ -1,0 +1,27 @@
+{
+  "name": "quire",
+  "version": "0.1.0",
+  "description": "Skills that take a research paper from an idea to a published article: venue, topic, roadmap, literature, experiments, theory, drafting, review, audit and submission.",
+  "author": {
+    "name": "Vyron Vasileiadis",
+    "url": "https://github.com/fedonman"
+  },
+  "homepage": "https://github.com/fedonman/quire",
+  "repository": "https://github.com/fedonman/quire",
+  "license": "Apache-2.0",
+  "keywords": ["quire", "research", "paper", "academic-writing", "latex", "peer-review"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Quire",
+    "shortDescription": "Take a research paper from idea to publication.",
+    "longDescription": "Choose a venue and a topic, set up a paper repository, plan the work as numbered steps, gather and verify the literature, run experiments and proofs, draft within the venue's limits, review and revise, audit every claim, and prepare the submission.",
+    "developerName": "Vyron Vasileiadis",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "Set up a paper repository for my idea and find a venue for it.",
+      "Run the next step of the paper roadmap.",
+      "Where does the paper stand?"
+    ]
+  }
+}

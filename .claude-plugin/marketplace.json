@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "quire",
+  "owner": {
+    "name": "Vyron Vasileiadis",
+    "url": "https://github.com/fedonman"
+  },
+  "description": "Quire: skills that take a research paper from an idea to a published article, with every claim traced to its evidence and every choice that matters left to the author.",
+  "plugins": [
+    {
+      "name": "quire",
+      "source": "./plugins/quire",
+      "description": "The whole paper pipeline: venue and topic, repository and roadmap, literature, experiments, theory, outline, exhibits, drafting, polishing, simulated and real review, integrity audit, and submission."
+    }
+  ]
+}

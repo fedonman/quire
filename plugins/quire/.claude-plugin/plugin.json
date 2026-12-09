@@ -1,0 +1,10 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "quire",
+  "version": "0.1.0",
+  "description": "The whole paper pipeline: venue and topic, repository and roadmap, literature, experiments, theory, outline, exhibits, drafting, polishing, simulated and real review, integrity audit, and submission.",
+  "author": { "name": "Vyron Vasileiadis", "url": "https://github.com/fedonman" },
+  "homepage": "https://github.com/fedonman/quire",
+  "license": "Apache-2.0",
+  "keywords": ["quire", "research", "paper", "academic-writing", "latex", "peer-review"]
+}

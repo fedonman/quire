@@ -1,0 +1,53 @@
+# Settings for tools/stylecheck.py. quire-init writes the defaults, quire-venue
+# sets the checks the venue's style calls for, and quire-outline adds the style
+# sheet's terms to avoid. Patterns are Python regular expressions, matched
+# case-insensitively on whole words.
+
+# Order in which section files are reported (file stems); others follow.
+order = ["abstract", "introduction"]
+
+# "american" flags British spellings; "british" flags American ones.
+spelling = "american"
+
+# Numerals from 1 to this value are flagged when no unit follows (IEEE and
+# Chicago spell out one to ten; APA spells out below 10, so use 9).
+numerals_max = 10
+
+
+[checks]
+banned-word = true
+banned-construction = true
+dash = true                     # em and en dashes as sentence punctuation
+bold = true                     # bold inside paragraphs
+list-env = true                 # itemize and enumerate in the body
+signpost = true                 # off for venues that expect "Section 2 describes..."
+eg-ie-etc = true
+spelling = true
+eq-ref = false                  # on when the venue prescribes a form, such as "(1)"
+callout = true                  # figure and table call-outs, to check form and order
+unsupported-superlative = true  # first, only, state of the art, significantly
+number-words = true
+style-sheet-avoid = true
+passive-candidate = true
+numerals = true
+serial-comma = true
+heading = true
+
+[words]
+# Stock vocabulary that marks generated prose, and the author's own exclusions.
+banned = [
+  "delv\\w*", "crucial\\w*", "pivotal", "landscape\\w*", "realms?", "tapestr\\w*",
+  "seamless\\w*", "cutting-edge", "game-changer\\w*", "unlock\\w*", "harness\\w*",
+  "showcas\\w*", "underscor\\w*", "foster\\w*", "paramount", "leverag\\w*",
+  "navigat\\w*", "robust\\w*", "owe", "owes", "owed", "owing", "contract\\w*",
+]
+# Extra constructions to flag, beyond the built-in list ("not only", "it's not X,
+# it's Y", "plays a crucial role", "it is worth noting", rhetorical questions).
+constructions = []
+# Terms the style sheet rules out for this article (docs/plan/style-sheet.md).
+avoid = []
+
+# Project-specific checks:
+# [[custom]]
+# name = "et-al-space"
+# pattern = "et al\\.\\s+[a-z]"

@@ -1,0 +1,48 @@
+% Placeholder written by quire-init. quire-venue replaces this file with the
+% venue's own template, keeping the \pending macro, the \ifreview switch and
+% the \input lines.
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage[colorlinks,urlcolor=blue,linkcolor=blue,citecolor=blue]{hyperref}
+
+% Evidence that does not exist yet, printed in red inside brackets. Drafts
+% write \pending{E2: speedup at 64 cores} instead of a number. The macro stays
+% defined for revisions; `make final` fails while any marker is left.
+\newcommand{\pending}[1]{\textcolor{red}{[#1]}}
+
+% The anonymized review build: `make review` defines \reviewbuild, and
+% everything that names the authors sits in \ifreview ... \else ... \fi.
+% With a class that has its own anonymous option (acmart's `anonymous`),
+% switch that option on \ifdefined\reviewbuild instead.
+\newif\ifreview
+\ifdefined\reviewbuild \reviewtrue \fi
+\hypersetup{pdfauthor={}, pdftitle={}}
+
+\title{\pending{title}}
+\ifreview
+  \author{Anonymous}
+\else
+  \author{\pending{authors}}
+\fi
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+% quire-outline adds one \input per section here, in the outline's order.
+
+% The build stops with "missing \item" in main.bbl until the first \cite exists.
+\bibliographystyle{plain}
+\bibliography{references}
+
+% Biographies and acknowledgments, where the venue prints them, go inside
+% \ifreview\else ... \fi so the review build leaves them out.
+
+\end{document}

@@ -1,0 +1,13 @@
+# Build outputs
+paper/build/
+paper/*-diff*.tex
+
+# Experiment environments and caches
+experiments/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Editor and OS files
+.DS_Store
+*.swp
